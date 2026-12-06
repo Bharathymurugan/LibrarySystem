@@ -125,10 +125,6 @@ Plan and understand the detailed functionality of an existing or future scenario
 
 <img width="672" height="668" alt="Screenshot 2026-12-01 102132" src="https://github.com/user-attachments/assets/c81da490-5c8c-4baa-9820-34d0246c0a85" />
 
-# RESULT:
-The UML diagrams have been successfully executed
-
-
 
 
 # RESULT
